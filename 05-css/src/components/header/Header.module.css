@@ -1,0 +1,20 @@
+.header{
+  background-color: rgb(79, 177, 173);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 20px;
+  margin:5px;
+}
+.btn{
+  background-color:#dee640da;
+  color:rgb(72, 123, 234);
+  padding:4px 8px;
+  border-radius: 10px;
+  justify-content: space-between;
+  margin: 5px;
+}
+.logo{
+  text-decoration: underline;
+  color: aquamarine;
+}
