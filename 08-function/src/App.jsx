@@ -1,8 +1,17 @@
 import React from 'react'
 
 const App = () => {
+
+   const pageScrolling  = () =>{
+    console.log('page scrolling...');
+   }
   return ( 
-      <div>
+      <div onWheel ={(elem)=>{
+        console.log(elem) 
+
+        // pageScrolling()
+
+      }}>
          <div className="page1"></div>
          <div className="page2"></div>
          <div className="page3"></div>
