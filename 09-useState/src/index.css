@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: rgb(41, 34, 34);
+}
+button{
+  padding: 10px 20px;
+  margin: 25px;
+  background-color: antiquewhite;
+  color: rgb(52, 55, 200);
+  border-radius: 30px;
+}
+h1{
+  padding: 20px 90px;
+  margin: 20px;
+  width: fit-content;
+  font-size: 120px;
+  background-color: antiquewhite;
+  color: rgb(0, 0, 0);
+  border-radius: 30px;
+  margin: 25px solid black;
+}
